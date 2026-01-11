@@ -41,6 +41,8 @@ namespace Create_Mod_Calculator_App
 
         private double CalculateItemsPerSec(Dictionary<string, double> inputs)
         {
+
+            // Calculation slightly off. OG code uses (int) to truncate the items/sec decimals away
             double rpm = inputs["RPM"];
             if (rpm < 0 || rpm > 256)
                 throw new ArgumentOutOfRangeException(nameof(rpm), "RPM must be between 0 and 256");
